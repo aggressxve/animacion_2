@@ -1,0 +1,61 @@
+# Archivos temporales y de caché
+*.log
+*.bak
+*.tmp
+*.swp
+*.pyc
+*.melc
+*.mcx
+*.mcf
+
+# Archivos de Maya
+*.autosave
+*.mayaSwatches
+*.mod
+*.mp
+*.xgen
+*.xgd
+*.xgidx
+*.xgdb
+*.xgcache
+*.xgdata
+*.xgdesc
+*.xggeom
+*.xgjson
+*.xgprt
+*.xgscalp
+*.xgshape
+*.xgtex
+*.xgxml
+*.xginfo
+*.xgmap
+
+# Carpetas generadas por Maya
+__MACOSX/
+mayaRenderLog/
+mayaCrashLog/
+mayaTemp/
+mayaData/
+mayaProjects/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Archivos de sistema de Windows
+desktop.ini
+
+# Archivos de control de versiones
+*.scc
+*.vssscc
+
+# Archivos de Python si usas scripts
+__pycache__/
+*.pyo
+*.pyd
